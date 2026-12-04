@@ -1,0 +1,2492 @@
+[
+ {
+  "repo": "CAIN-42-Superorganism",
+  "description": "CAIN-42: an AGI\u2013RSI superorganism on a Byzantine trust fabric. It doesn't read prompts, it gates actions. AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-001-long-run-engineering-attestation",
+  "description": "CAIN-42 Agentic-75 product \u2014 Full-day autonomous software engineering. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-002-physical-autonomy-assurance-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agent-operated molecular-biology laboratories. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-003-discovery-loop-evidence-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Closed-loop experimental discovery. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-004-proof-carrying-change-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Machine-checkable security proofs. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-005-research-provenance-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Open-world multi-agent mathematical discovery. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-006-swarm-delegation-audit",
+  "description": "CAIN-42 Agentic-75 product \u2014 Single-prompt coordination of specialised agent teams. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-007-physical-action-twin-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Digital twins for safe physical agent actions. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-008-robotics-release-gate-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Robot programming through agent teams. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-009-autonomous-r-d-change-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 End-to-end autonomous R&D loops. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-010-failure-driven-improvement-audit",
+  "description": "CAIN-42 Agentic-75 product \u2014 Failure-driven agent improvement. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-011-formal-artifact-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Self-supervised theorem discovery. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-012-research-evidence-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Experimentally validated biological binder discovery. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-013-multi-model-orchestration-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Multi-model workflow orchestration. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-014-memory-authority-audit",
+  "description": "CAIN-42 Agentic-75 product \u2014 Persistent, correction-aware agent memory. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-015-context-integrity-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Retained reasoning and context compaction. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-016-memory-consolidation-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Offline memory consolidation (dreaming). Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-017-portable-skill-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agent skills as a portable ecosystem standard. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-018-enterprise-agent-governance-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Full-stack agent safety infrastructure. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-019-runtime-containment-audit",
+  "description": "CAIN-42 Agentic-75 product \u2014 Runtime agent quarantine. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-020-os-containment-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Operating-system-enforced agent containment. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-021-agent-credential-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Task-scoped, short-lived agent credentials. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-022-agent-wallet-mandate-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Bounded agent identities and wallets. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-023-vulnerability-to-patch-proof",
+  "description": "CAIN-42 Agentic-75 product \u2014 Autonomous vulnerability investigation and repair. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-024-coding-agent-action-gate",
+  "description": "CAIN-42 Agentic-75 product \u2014 Coding agents inside native development tools. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-025-fleet-governance-design-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Reported orchestration of 10,000 concurrent agents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-026-signed-deliverable-pack",
+  "description": "CAIN-42 Agentic-75 product \u2014 Finished knowledge-work deliverables. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-027-agent-lease-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Always-on workplace teammates. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-028-mobile-agent-action-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Cross-application mobile task execution. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-029-personal-context-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Personal context connected to mobile actions. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-030-business-system-connector-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agent communication across business systems. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-031-context-graph-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Shared organisational context graphs. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-032-research-retrieval-provenance",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agent-assisted search through biological archives. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-033-clinical-tool-boundary-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Pathology agents as interoperable MCP tools. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-034-regulated-workflow-evidence-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Clinical-trial oversight agents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-035-real-time-agent-gate-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Voice agents that reason while listening. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-036-threat-investigation-evidence-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Evidence-grounded threat investigation. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-037-enterprise-execution-governance",
+  "description": "CAIN-42 Agentic-75 product \u2014 Enterprise agent execution with governance. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-038-parallel-agent-run-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Multi-agent desktop supervision. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-039-fast-path-authority-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Faster models for collaborative subagents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-040-creative-tool-boundary-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Native creative-project editing through MCP. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-041-creative-workflow-provenance",
+  "description": "CAIN-42 Agentic-75 product \u2014 Multistep creative agents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-042-background-agent-lease-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Continuous creative-production agents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-043-physical-schedule-assurance-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agentic construction scheduling. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-044-contract-evidence-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Evidence-based construction change orders. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-045-approval-gated-remediation-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 IT investigation with approval-gated remediation. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-046-ontology-policy-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Business ontologies for regulated-industry agents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-047-commerce-protocol-authority-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Universal commerce protocol. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-048-agent-checkout-mandate-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Browser payments without exposing card details. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-049-web-tool-definition-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Structured website actions through WebMCP. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-050-agent-interaction-risk-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Banking detection of agent activity. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-051-agent-identity-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Know Your Agent identity intelligence. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-052-agent-to-agent-deal-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Controlled agent-to-agent commerce experiments. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-053-consumer-agent-authority-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Consumer agents connected to real services. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-054-deployment-trace-evaluation",
+  "description": "CAIN-42 Agentic-75 product \u2014 Deployment-driven agent benchmarks. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-055-memory-evaluation-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Multi-session memory evaluation. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-056-benchmark-evidence-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Visually complex knowledge-work evaluation. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-057-commerce-refusal-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Shopping benchmarks that reward refusing bad purchases. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-058-framework-evaluation-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Repeated-run comparisons of agent frameworks. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-059-browser-agent-control-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 More efficient browser representations and action loops. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-060-research-toolchain-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Composable web-research toolchains. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-061-domain-model-authority-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 CRM-specialised reasoning models. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-062-local-agent-containment-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Local AI coding on personal computers. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-063-chat-approval-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agent permission review inside collaboration tools. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-064-agent-inventory-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Enterprise agent inventory and cost accountability. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-065-mobile-data-boundary-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Work\u2013personal data separation for mobile agents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-066-browser-errand-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Mobile browser agents for real-world errands. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-067-campaign-authority-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agent-to-agent advertising execution. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-068-third-party-agent-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Bring-your-own-agent advertising. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-069-interop-authority-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Agentic advertising interoperability standards. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-070-brand-agent-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Retailer-controlled agents in search. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-071-proactive-agent-lease-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Proactive personal assistants. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-072-saved-workflow-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Reusable user-defined workflow skills. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-073-industrial-knowledge-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Industrial expertise captured as agents. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-074-mobile-expansion-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Broader international mobile-agent deployment. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-a75-075-delegation-measurement-review",
+  "description": "CAIN-42 Agentic-75 product \u2014 Observational evidence of larger task delegation. Signed sample, published rules, offline verifier.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-ace-cognition",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 ACE cognition: autonomous evolution, prior replication, split-majority controls.",
+  "bundles": 3
+ },
+ {
+  "repo": "cain-42-aether33-memory",
+  "description": "AETHER-33: governed memory for AI agents. 15/15 checks live from outside; signed tenant export verifies offline.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-agentic-75",
+  "description": "CAIN-42 \u00b7 Agentic 75 \u2014 75 agentic-AI developments, 75 governed products \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-agentic-75-live-sweep",
+  "description": "All 75 live Agentic-75 governance engines swept from outside: 259/259 verdicts match their published cases.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-always-no",
+  "description": "A governed execution boundary whose evidence a third party can verify offline. NO by default; prove it and CAIN says YES with a signed, offline-verifiable receipt.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-approval-and-triage",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 approval economics: standing approval, reviewer value, triage, value weight and the proxy/constraint gap.",
+  "bundles": 5
+ },
+ {
+  "repo": "cain-42-arc-object-centric",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 ARC and object-centric representation studies on real ARC tasks.",
+  "bundles": 2
+ },
+ {
+  "repo": "cain-42-architecture-docs",
+  "description": "The canonical 7-moat architecture, the Byzantine fault model, the trust kernel's formal invariants and the governance specification. This is the system the evidence is evidence of.",
+  "bundles": 7
+ },
+ {
+  "repo": "cain-42-audit-product-black-box",
+  "description": "CAIN-42 product \u2014 A replayable, signed reconstruction of what the agent actually did. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-audit-product-fix-prove",
+  "description": "CAIN-42 product \u2014 We ship the patch and prove it: the test fails on the old code and passes on the new. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-audit-product-fleet-passport",
+  "description": "CAIN-42 product \u2014 One signed certificate per agent, plus a fleet certificate and AIBOM. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-audit-product-insurance-brief",
+  "description": "CAIN-42 product \u2014 The technical file an AI-liability underwriter asks for. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-audit-product-mcp-review",
+  "description": "CAIN-42 product \u2014 Review the tool surface an agent can reach, with the smallest patch. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-audit-product-policy-redteam",
+  "description": "CAIN-42 product \u2014 Attack the guardrail, prove the patch closes every breach. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-audit-product-safety-pack",
+  "description": "CAIN-42 product \u2014 Answers the AI-agent questionnaire that is blocking a deal. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-benchmark-memory-sanitizer",
+  "description": "CAIN-42 benchmark \u2014 deepset prompt-injections (Apache-2.0), held-out results, baseline, provenance and harness.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-benchmark-reports",
+  "description": "The long-form audits, including the ones that grade the ecosystem poorly. Published unedited so the record cannot be curated after the fact.",
+  "bundles": 3
+ },
+ {
+  "repo": "cain-42-benchmark-trust-kernel",
+  "description": "CAIN-42 benchmark \u2014 1,800 evaluations, latency, 46,800 invariant checks, and the fail-closed false-denial rate.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-changelogs",
+  "description": "Every public changelog page, as served. A timeline that can be diffed against the evidence bundles.",
+  "bundles": 7
+ },
+ {
+  "repo": "cain-42-citegate",
+  "description": "A pre-flight gate for RAG answers: no citations, weak sources or missing structure never ship. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-claim-cross-host-durability",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: A governed memory can be replicated across hosts, verified from the remote copy alone, and recovered after a partition or a killed writer \u2014 under the ",
+  "bundles": 16
+ },
+ {
+  "repo": "cain-42-claim-discovery-allocation",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: Under a fixed budget, allocating experiments by a principled rule (information, pairing, stopping) finds materially more true improvements than equal ",
+  "bundles": 32
+ },
+ {
+  "repo": "cain-42-claim-governed-memory",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: At equal total experience, one governed shared memory lets a team hold and combine content that no single agent holds \u2014 while at equal content it does",
+  "bundles": 116
+ },
+ {
+  "repo": "cain-42-claim-graph",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claims, supporting bundles and contradicting bundles as a graph.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-claim-inheritance",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: A verified improvement, inherited by the next search, produces better results than starting over at an equal budget.",
+  "bundles": 28
+ },
+ {
+  "repo": "cain-42-claim-model-proposed-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: A real language model can propose mechanisms inside a governed loop, and the loop's verdicts depend on independent verification rather than on the mod",
+  "bundles": 14
+ },
+ {
+  "repo": "cain-42-claim-poison-boundary",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: A signed record proves authorship, not truth. Distinct, fully logged, independently reproduced evidence is what resists a liar \u2014 and the line publishe",
+  "bundles": 111
+ },
+ {
+  "repo": "cain-42-claim-real-workloads",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: The governed boundary and the governed memory have been exercised on real host traffic, real third-party source and real key material \u2014 with the limit",
+  "bundles": 10
+ },
+ {
+  "repo": "cain-42-claim-verification-craft",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 claim dossier: A result is only as trustworthy as the tests and statistics behind its verdict. This dossier audits the audit: mutation scoring, a false-safe product ",
+  "bundles": 17
+ },
+ {
+  "repo": "cain-42-competitive-landscape",
+  "description": "CAIN-42 competitive landscape \u2014 sourced side-by-side comparisons with the public state of MCP gateways, agent security, AI governance, memory, RSI research and BFT; includes where CAIN is behind.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-conformal-forecast-line",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 the forecast line: conformal intervals, adaptive calibration, robust trimming and non-stationary forecasts.",
+  "bundles": 4
+ },
+ {
+  "repo": "cain-42-corpus-manifest",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 every OMEGA-ALLOWED bundle, its seal and Merkle root, in one manifest.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-discovery-files",
+  "description": "llms.txt, robots.txt, sitemap.xml and the .well-known manifests that describe the system to machines. The index a crawler sees.",
+  "bundles": 6
+ },
+ {
+  "repo": "cain-42-driftguard",
+  "description": "MCP rug-pull and tool-shadowing detection: pin a tool definition, catch any change before it runs. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-early-rsi-e129-e300",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 The early RSI programme: E129 compounding through E300 certificates and exact identification",
+  "bundles": 147
+ },
+ {
+  "repo": "cain-42-experiment-governance",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 experiment governance: preregistered contracts, manifests, budget ledgers, escrow lifecycles and confirmation allocation.",
+  "bundles": 14
+ },
+ {
+  "repo": "cain-42-external-review-ledger",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 the external-review status, kept as data. Currently zero attestations.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-fairgate",
+  "description": "Hiring-AI bias audits on the EEOC four-fifths rule, with exact arithmetic. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-falsework",
+  "description": "CAIN-42 \u00b7 FALSEWORK \u2014 a deterministic detector for code that fakes its own success \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-falsework-live-eval",
+  "description": "FALSEWORK tested live on 26 labelled code samples: 9/13 fake checks caught, 0/13 honest flagged, misses published.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-flowgate",
+  "description": "Validate an agent pipeline's dependency graph before anything runs. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-formal-assurance",
+  "description": "CAIN-42 \u00b7 Formal assurance \u2014 invariants, conformance and governance proofs \u00b7 offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-formal-verification",
+  "description": "CAIN-42 formal \u2014 TLA+ specs and raw TLC results: two bounded VALID models, three runs incomplete at 900 s.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-frontier-research-lines",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 Frontier research lines: transfer, real benchmarks (CLADDER, ARC), Level-E, lineage exchange, open-world foundries",
+  "bundles": 110
+ },
+ {
+  "repo": "cain-42-governed-memory-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 governed shared memory: cross-mission, cross-host, partition recovery, retention and shared-memory scaling.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-governed-organism",
+  "description": "CAIN-42 \u00b7 The governed organism \u2014 every action through a signed boundary \u00b7 offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-governed-shared-memory",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 One governed shared memory: verified writes, grants, revocation, tombstones, compaction, federation",
+  "bundles": 64
+ },
+ {
+  "repo": "cain-42-honesty-and-claims",
+  "description": "The public claim matrix, the overclaim corrections, and the wording policy. A trust product should publish the sentences it is not allowed to say.",
+  "bundles": 5
+ },
+ {
+  "repo": "cain-42-huggingface-space",
+  "description": "Source of the CAIN-42 Hugging Face Space",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-inheritance-organisms",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 Inheritance, meta-research and lineage organisms (PRS, META, IOP, ORG, SYNTH, OEL, CROWN, LEV, ACE, CIC, CLW)",
+  "bundles": 89
+ },
+ {
+  "repo": "cain-42-keystone",
+  "description": "CAIN-42 \u00b7 KEYSTONE \u2014 a fix is only verified when someone else's test proves it \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-ksr-early-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 KSR-1..KSR-14: real-code repair, live-model trinity, witness provenance, open-ended ascent.",
+  "bundles": 14
+ },
+ {
+  "repo": "cain-42-ksr-governed-memory-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 KSR line: recursive self-improvement over one governed memory across missions",
+  "bundles": 38
+ },
+ {
+  "repo": "cain-42-ksr-open-ended-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 KSR-15..KSR-34: unified frontier, freeform AST, model-invented miners, retention, open-ended RSI.",
+  "bundles": 23
+ },
+ {
+  "repo": "cain-42-leakguard",
+  "description": "Stop secrets and personal data from being pasted into AI tools. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-level-e-program",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 the Level E programme: meta-improvement levels, gate calibration, selector fidelity.",
+  "bundles": 21
+ },
+ {
+  "repo": "cain-42-liftgate",
+  "description": "A/B testing for AI features that refuses to call a winner the data cannot support. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-live-gate-attack-kit",
+  "description": "Attack CAIN-42's live gate yourself: 20 scenarios, every signed decision verified offline, tamper and replay refused.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-long-horizon-missions",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 long-horizon campaigns (12 h, 24 h) and the 72-hour soak record, with their published limits.",
+  "bundles": 3
+ },
+ {
+  "repo": "cain-42-mcp-scanner-live-eval",
+  "description": "MCP tool-poisoning scanner tested live on 26 labelled tool definitions: 10/14 malicious caught, 0/12 benign flagged, misses published.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-mcpgate",
+  "description": "CAIN-42 \u00b7 MCPGate \u2014 default-deny enforcement for AI tool calls \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-meta-research-labs",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 meta-research: PRS, META, IOP-1/2, ORG-1/2, OEL-1..3 and SYNTH-1/2.",
+  "bundles": 5
+ },
+ {
+  "repo": "cain-42-model-backed-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 model-RSI: discovery loops where a real model proposes and CAIN verifies.",
+  "bundles": 2
+ },
+ {
+  "repo": "cain-42-nullius-verifiers",
+  "description": "CAIN-42 \u00b7 NULLIUS \u2014 standalone verifiers (nullius in verba: take nobody's word) \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-omega-seal",
+  "description": "CAIN-42 \u00b7 OMEGA SEAL \u2014 a numbered, single-use receipt for every decision \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-omega-seal-and-pbft-anchoring",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 OMEGA seals, PBFT quorum anchoring, revocation lifts, live-surface assurance",
+  "bundles": 52
+ },
+ {
+  "repo": "cain-42-operational-incidents",
+  "description": "CAIN-42 \u2014 our own PBFT safety incidents, quarantines, outages and forensic audits, published unedited.",
+  "bundles": 19
+ },
+ {
+  "repo": "cain-42-pbft-cluster",
+  "description": "CAIN-42 \u00b7 The CAIN-42 Byzantine trust fabric \u2014 PBFT cluster evidence \u00b7 offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-pbft-live-proof-chain",
+  "description": "3,186 signed PBFT proofs since Sept 2026, every link verifiable; live 4-replica cluster health.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-probegate",
+  "description": "ProbeGate: prompt-injection red-team for MCP servers. 34/34 SSRF/no-consent scan attempts refused. Re-checkable record.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-product-enterprise-verification",
+  "description": "CAIN-42 product \u2014 Verifies a whole batch of receipts at once and reports how many passed, how many were denials, and exactly which checks failed where. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-product-evidence-cloud",
+  "description": "CAIN-42 product \u2014 Append-only evidence log per client: every item is covered by one Merkle root, and any single item can be proven in without the rest. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-product-governance-certificates",
+  "description": "CAIN-42 product \u2014 Signs a certificate that an agent passed every named check; refuses to certify if any check failed or has no evidence. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-product-governance-proof",
+  "description": "CAIN-42 product \u2014 Proves which policy and state a decision was made under: the receipt only passes if its policy hash matches the one you pinned. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-product-governance-receipts",
+  "description": "CAIN-42 product \u2014 Issues a signed ALLOW or DENY receipt for one agent action, checked against authority, scope, risk and spending limits. Verifies offline. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-product-proof-exchange",
+  "description": "CAIN-42 product \u2014 Selective disclosure between companies: share only the evidence items you choose, signed, and the other side proves they belong to your full record. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-product-verify",
+  "description": "CAIN-42 product \u2014 Checks any CAIN receipt against signer keys you pinned from a separate channel. Reports every failed check by name. Self-test recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-proof-carrying-agency",
+  "description": "CAIN-42 \u00b7 Proof-carrying machine agency \u00b7 offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-proofloop",
+  "description": "CAIN-42 \u00b7 PROOFLOOP \u2014 find the bug, prove it, sign it \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-quorum-seal",
+  "description": "Signed, tamper-evident multi-party decisions with automatic escalation on dissent. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-real-workloads",
+  "description": "CAIN-42 \u00b7 Real workloads \u2014 CAIN-42 on real data, not microcosms \u00b7 signed, offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rekor-anchored-evidence",
+  "description": "33 daily anchors in Sigstore's public Rekor log: CAIN-42's evidence history cannot be rewritten unnoticed.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-reproduce",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one command / one container to verify the eight claim dossiers.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-retrieval-trust-line",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 retrieval trust: union, pinned hashes, Byzantine indexes, provenance votes and the global run registry.",
+  "bundles": 10
+ },
+ {
+  "repo": "cain-42-rsi-artifact-inventory",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 every sealed bundle with seal, verifier, size and mirror, as CSV and JSON.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-certificates",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 the certificate line: minimal certificates, hitting numbers, audit budgets and noise-robust auditing.",
+  "bundles": 19
+ },
+ {
+  "repo": "cain-42-rsi-claim-ledger",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 every public claim, its status, supporting bundle and counter-evidence, in one ledger.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-corrections",
+  "description": "Every disclosed deviation, analysis correction and erratum from the sealed corpus. These are first-class records here, not footnotes: four of the strongest results in the line required one (false-positive predicates, a mis-specified gate, a metric that summed the wrong agents).",
+  "bundles": 333
+ },
+ {
+  "repo": "cain-42-rsi-data-discovery",
+  "description": "The per-world rows behind the discovery-allocation line, for independent re-analysis. A statistician can recompute the paired contrasts and the power calculations without our engine.",
+  "bundles": 32
+ },
+ {
+  "repo": "cain-42-rsi-data-inheritance",
+  "description": "The per-world rows behind the inheritance and meta-research line. Includes the controls that make the claim honest: random generalisation, cold search, hand-written constant.",
+  "bundles": 109
+ },
+ {
+  "repo": "cain-42-rsi-data-memory",
+  "description": "The per-mission rows behind the governed-memory line, including the amnesia, solo and churn arms. Large enough to re-run the paired tests, small enough to inspect.",
+  "bundles": 45
+ },
+ {
+  "repo": "cain-42-rsi-decidability",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 decidability: the RSI decidability docket, mutation audit, pilot audit and frontier docket.",
+  "bundles": 13
+ },
+ {
+  "repo": "cain-42-rsi-depth-series",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 the RSI depth series (depth-2, depth-2b, depth-2c).",
+  "bundles": 3
+ },
+ {
+  "repo": "cain-42-rsi-evidence",
+  "description": "439 OMEGA-sealed CAIN-42 RSI / organism bundles with standalone offline verifiers",
+  "bundles": 695
+ },
+ {
+  "repo": "cain-42-rsi-evidence-lab",
+  "description": "CAIN-42 RSI evidence lab: E280/E161 external benchmarks, claims matrix, eval cards, rerun packet, compute ledger, negatives and retractions",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-exp-001",
+  "description": "20,000 preregistered task-runs: verified inheritance beats cold (+63.6 pts), random (+82.8) and double compute (+24.7). Continuous uncurated growth loses to a frozen library (H4 failed). Signed, offline-verifiable.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-exp-002",
+  "description": "20,000 preregistered task-runs: uncurated growth hurts; usage-count curation does not recover the frozen library and does not beat double compute. Signed, offline-verifiable.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-exp-003",
+  "description": "20,000 preregistered runs: a held-out admission signal repaired an 8-of-12 library to 1.000 without an oracle, beating growth, usage curation and double compute. FALSEWORK REAL; independent witness passes real, fails broken.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-falsification",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 the eight headline claims, their falsifiers and the command to try to break each one.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-hub",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 navigation across every sealed bundle and every mirror repository.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-lab",
+  "description": "CAIN-42 RSI Lab: external-benchmark evidence (E280), claims matrix, eval cards, rerun protocol, compute ledger, negatives and retractions",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-limitations",
+  "description": "What each study says it cannot show, in its own words. This is the anti-marketing file: read it before quoting any headline.",
+  "bundles": 518
+ },
+ {
+  "repo": "cain-42-rsi-lineage-tests",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 lineage tests: cross-lineage transfer, non-recursive ceilings, root-cause and identifiability.",
+  "bundles": 25
+ },
+ {
+  "repo": "cain-42-rsi-master-prompt",
+  "description": "The operating rules for the RSI programme: gates, honesty invariants and the next planned cycles. Published so a reviewer can hold the work to its own standard.",
+  "bundles": 3
+ },
+ {
+  "repo": "cain-42-rsi-milestones-e100-e199",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed milestone studies E100\u2013E199 (early research organism, E129\u2013E157 RSI, E180\u2013E196).",
+  "bundles": 16
+ },
+ {
+  "repo": "cain-42-rsi-milestones-e200-e299",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed milestone studies E200\u2013E299 (certificates, identifiability, audit strength, E237\u2013E298).",
+  "bundles": 55
+ },
+ {
+  "repo": "cain-42-rsi-milestones-e300-e349",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed milestone studies E300\u2013E349 (certificate soundness, Byzantine oracles, audit budgets).",
+  "bundles": 57
+ },
+ {
+  "repo": "cain-42-rsi-milestones-e350-e399",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed milestone studies E350\u2013E399 (drift defence, exception leases, governed memory, quorum laws).",
+  "bundles": 89
+ },
+ {
+  "repo": "cain-42-rsi-milestones-e400-e449",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed milestone studies E400\u2013E449 (shared-memory RSI, audience independence, mission receipts).",
+  "bundles": 80
+ },
+ {
+  "repo": "cain-42-rsi-milestones-e450-e499",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed milestone studies E450\u2013E499 (derivational repair, scope-certified repair, verification value, queueing).",
+  "bundles": 58
+ },
+ {
+  "repo": "cain-42-rsi-milestones-e500-plus",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed milestone studies from E500 onward.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-rsi-negative-results",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 published negative and partial results, kept and labelled exactly as sealed.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-papers",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 every public final report, limitations section and technical paper PDF, indexed to its sealed bundle.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-phase-1",
+  "description": "RSI-PD-1: compounding phase diagram \u2014 180 campaigns, 4 arms, 25,920 arm-task evaluations, sealed and verifiable",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-preregistrations",
+  "description": "The hypotheses, thresholds, salts and stopping rules recorded before the run. A reader can check what changed after the data arrived; the corrections repository lists every change that did.",
+  "bundles": 1131
+ },
+ {
+  "repo": "cain-42-rsi-reanalysis",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 recompute all 50 RSD-1 contrasts from paired rows with scipy and compare every field.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-reviewer-questions",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 24 questions a serious reviewer asks, answered from the sealed record.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-rungs",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 the RSI-rung series: depth-2 saturation, log-gap, beyond-six and label-budget studies.",
+  "bundles": 21
+ },
+ {
+  "repo": "cain-42-rsi-sel-1",
+  "description": "RSI-SEL-1: selection under a matched admission budget \u2014 6 selectors, 40 campaigns, 4,320 sealed evaluations, sealed and verifiable",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-rsi-tamper-suite",
+  "description": "The mutations each evidence bundle was tested against, including re-signed semantic edits. It shows the difference between a hash that detects a byte change and a verifier that detects a lie.",
+  "bundles": 175
+ },
+ {
+  "repo": "cain-42-service-adversarial-fuzzer",
+  "description": "CAIN-42 service \u2014 Adversarial fuzzer for agent and tool boundaries. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-crucible",
+  "description": "CAIN-42 service \u2014 Adversarial test harness for governed agents. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-decision-intelligence",
+  "description": "CAIN-42 service \u2014 Decision layer that turns evidence into an allow/deny with a proof object. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-mcts-engine",
+  "description": "CAIN-42 service \u2014 Monte-Carlo tree search planner with a bounded, inspectable policy. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-memorymesh",
+  "description": "CAIN-42 service \u2014 Memory mesh service with per-tenant isolation and verification hooks. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-shadow-agent-scanner",
+  "description": "CAIN-42 service \u2014 OWASP-oriented scanner for shadow AI agents and their reachable tools. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-swarm-orchestrator",
+  "description": "CAIN-42 service \u2014 Orchestrates a governed swarm with per-agent leases and containment hooks. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-tee-verifier",
+  "description": "CAIN-42 service \u2014 Remote attestation verifier for confidential-computing quotes (declared, not hardware-verified on this host). Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-service-trust-state-engine",
+  "description": "CAIN-42 service \u2014 Evidence-backed trust score per agent, with a decision gate and recovery path. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-sia-discovery-science",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 SIA / DG7 / CTD / CSP / RSD: how a colony discovers real improvements (decision-grade, sparse, confirm-to-decide)",
+  "bundles": 78
+ },
+ {
+  "repo": "cain-42-study-acx",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Surface-invariant causal reading on the public CLADDER benchmark, and the meta-policy that lost.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-csp2",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The protocol gain replicates where discovery is hard and is harmless where it is easy.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ctd",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The confirmation protocol, not the estimator, was the ceiling.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-dg7",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Decision-grade stopping: most of the true improvements from less than half the budget.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e150-recursive-research",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e150-recursive-research-2026-11-22`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e151-self-writing-research",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e151-self-writing-research-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e152-compounding-code",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e152-compounding-code-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e154-claude-research-phase1",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e154-claude-research-phase1-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e154-claude-research-r2",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e154-claude-research-r2-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e155-superorganism-preregistration",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e155-superorganism-preregistration-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e155-superorganism-test",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e155-superorganism-test-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e156-atlas-replication",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e156-atlas-replication-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e157-research-organism",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e157-research-organism-2026-11-23`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e180-prereg-chain",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e180-prereg-chain-2026-11-24`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e181-compounding-chains",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e181-compounding-chains-2026-11-24`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e185-audit-of-e184",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e185-audit-of-e184-2026-11-24`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e187-strengthened-learner",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e187-strengthened-learner-2026-11-24`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e195-multidomain-rsi-organism",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e195-multidomain-rsi-organism-2026-11-24`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e196-adaptive-lml-gp-organism",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e196-adaptive-lml-gp-organism-2026-11-24`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e200-library-rules",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e200-library-rules-2026-11-24`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e237-campaign",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e237-campaign-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e237-persistent-organism",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e237-persistent-organism-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e239-model-policies",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e239-model-policies-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e241-model-selectors",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e241-model-selectors-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e242-ood-selectors",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e242-ood-selectors-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e244-integer-policy",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e244-integer-policy-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e246-recursive-policy",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e246-recursive-policy-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e246x-meta-method-transfer",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e246x-meta-method-transfer-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e246y-level-e-selector",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e246y-level-e-selector-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e247-code-policies",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e247-code-policies-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e247-representation-escape",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e247-representation-escape-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e249-graph-policies",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e249-graph-policies-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e250-synth-checkpoints",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e250-synth-checkpoints-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e251-costseq",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e251-costseq-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e252-winners-curse",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e252-winners-curse-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e253-nested-cv",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e253-nested-cv-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e255-graph-cv",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e255-graph-cv-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e256-canonical-index",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e256-canonical-index-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e259-dnf-structure",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e259-dnf-structure-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e261-dnf-replication",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e261-dnf-replication-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e263-heldout-structure",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e263-heldout-structure-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e264-larger-grammar",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e264-larger-grammar-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e265-beam-grammar",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e265-beam-grammar-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e265-exact-structure",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e265-exact-structure-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e266-canonical-index-v2",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e266-canonical-index-v2-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e267-canonical-index-v3",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e267-canonical-index-v3-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e268-complete-solver",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e268-complete-solver-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e269-complete-identifiability",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e269-complete-identifiability-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e271-active-identification",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e271-active-identification-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e272-active-identification",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e272-active-identification-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e273-active-scales",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e273-active-scales-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e274-model-repair-scale",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e274-model-repair-scale-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e275-model-prior",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e275-model-prior-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e281-byzantine-oracle",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e281-byzantine-oracle-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e282-four-oracle",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e282-four-oracle-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e283-audit-gated",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e283-audit-gated-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e284-cross-panel-audit",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e284-cross-panel-audit-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e285-dedup-cross-audit",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e285-dedup-cross-audit-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e286-audit-strength",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e286-audit-strength-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e287-adaptive-collusion",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e287-adaptive-collusion-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e288-audit-scales",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e288-audit-scales-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e289-boundary-cascade",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e289-boundary-cascade-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e290-escalation-strength",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e290-escalation-strength-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e291-correlated-anchors",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e291-correlated-anchors-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e292-crosscheck",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e292-crosscheck-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e293-quorum-threshold",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e293-quorum-threshold-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e294-correlated-crosschecks",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e294-correlated-crosschecks-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e295-complete-version-space",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e295-complete-version-space-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e295-index-v4",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e295-index-v4-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e296-hypothesis-pinning",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e296-hypothesis-pinning-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e297-claim-audit",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e297-claim-audit-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e298-index-v5",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e298-index-v5-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e298-pinning-depth",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e298-pinning-depth-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e299-trust-boundary",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `e299-trust-boundary-2026-11-25`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e356",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The scoped superorganism name test: a colony versus a single truthful read under a liar.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e370",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Doctrine v2: independence at every layer, with a falsifier for each condition.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e403m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The first shared-memory RSI study: composition across agents, poison refused.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e408r",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Four OS-process specialists, one governed memory, bounded generations.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e412m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: What a memory may make an agent believe: claimed versus verified seeding.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e413m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Verification stops contagion but does not compound \u2014 the selection signal is the gap.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e416r",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Governed shared-memory RSI over real Python pipelines, with a PBFT epoch anchor.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e417m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: One governed memory across two hosts, with a remote-only audit.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e418m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A closed transport refuses the write with zero local rows; recovery restores identity.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e419s",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The memory scaling law \u2014 and the solo control that shows the lever is memory, not headcount.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e420m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Specialists holding two primitives each versus generalists \u2014 the content exception.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e420x",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Cross-mission reuse with an earned-attestation firewall: a signed claim is not an attestation.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e421d",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Three hosts, one governed memory, a 2-of-3 agreement and two injected faults.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e422m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: One memory turns four agents into one experiment scheduler.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e422n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A false failure is an attack: negative knowledge needs a re-audit.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e422x",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The colony's own signal: allocation under a captured auditor, published negative.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e423n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Who audits the failure? Unanimous-k tolerates k\u22121 colluders.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e423r",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The ranking is reliable; the winner is not.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e424n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: At equal content, the retrieval index is the mechanism, not the headcount.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e425l",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The equal-experience ledger: parity 3/3, and the exceptions that move.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e426c",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The content boundary falls: partial agents match an all-content agent at lower search cost.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e427n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Union, not majority: completeness is a set property.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e428n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Completeness and integrity are different operators.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e429n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Integrity is a pinned hash, not a vote.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e431n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Independence is required per axis, not per replica.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e433n",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The cheapest exact retrieval policy, cell by cell.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e437r",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Deleting a poisoned entry is not repair; rebuilding is.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e455m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Recover the job, not the action: derivational self-repair and its proved boundary.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e455r",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The stopping rule: same budget, more true discoveries, with a parity replication.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e456s",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The organism scheduler: the colony learns which agent to trust for which family.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e457c",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The skill card: a governed memory distilled for a cold-start agent.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e457m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Scope-certified repair: exact recovery is impossible, so certify where it agrees.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e458p",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The cause set: four records that decided it.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e459c",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The contrast set: why this one over that one.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e459m",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The world changed and the colony noticed: CUSUM routing under drift.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e462",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A colony may test many ideas; only a calibrated ledger may promote one.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e463cdm",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Four memories buy 152 experiments; one memory buys 240.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e463dpl",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Stopping is the bug: a discovery ledger finds several improvements at one budget.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e463s",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Act on a bound, not on a belief: cut catastrophic actions without losing the mean.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e464evg",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: What a bounded memory keeps: eviction is a retention policy.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e464t",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A support set is a claim, not a proof.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e465cfs",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A number on an experiment before it is spent \u2014 and where calibration does not buy decisions.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e465tse",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The exam belongs to the colony: a test chosen by the candidate's author is a claim.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e466nfc",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Detection is not recovery: a stale forecast is a trap.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e466prc",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Sign the analysis before you see the data.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e467esr",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Freshness is not honesty: an exam is a finite resource.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e468evs",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Who chooses the rows decides the score.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e469ebq",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A queue that trusts declared value is captured.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e470gma",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: One certificate for twelve sealed records.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e471gmc",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The certificate you can check in your own browser.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e474vbi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Verification is budgeted; not every claim deserves a re-run.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e476ico",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Intelligence compounding: what the line could and could not show.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e479cdx",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Capability dominance: a controlled comparison of inherited and cold agents.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e485pdi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Primitive identification: discovering the operator a family needs.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e488csp",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Cost-aware selection under the CSP protocol.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-e513",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Blind grammar transfer: what survives when the notation changes.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-iop",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Five generations in five OS processes, one signed registry: does inheritance survive a process boundary?",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-iop2",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Two meta-generations work; the third changes nothing. The plateau is the result.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr1-real-code-repair-process",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr1-real-code-repair-process-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr11-structural-rsi-breakthrough",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr11-structural-rsi-breakthrough-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr11s-structural-discovery",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr11s-structural-discovery-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr11t-composition-aware",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr11t-composition-aware-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr12-recursive-discovery-compounding",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr12-recursive-discovery-compounding-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr13",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: True bounded RSI: bounded experiments, no unbounded claim.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr13-structural-selection",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr13-structural-selection-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr14-ensemble-controlled",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr14-ensemble-controlled-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr14-scale100-bounded-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr14-scale100-bounded-rsi-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr15-unified-frontier-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr15-unified-frontier-rsi-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr16-freeform-ast-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr16-freeform-ast-rsi-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr17-meta-ast-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr17-meta-ast-rsi-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr18-external-task-bank",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr18-external-task-bank-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr2-keystone-supreme-rsi-evolution",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr2-keystone-supreme-rsi-evolution-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr20",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The first governed RSI campaign of the KSR line.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr21-supreme-meta-improver",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr21-supreme-meta-improver-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr22",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Open-ended AST capability discovery with a technical paper and a sealed campaign.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr23",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The trinity run with a live model: proposer, verifier, evidence \u2014 the model is never the judge.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr24-unbounded-synthesis-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr24-unbounded-synthesis-rsi-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr25",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Latent subgoals: can a colony invent the intermediate it was never given?",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr25l-long-horizon-memory-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr25l-long-horizon-memory-rsi-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr25m-memory-retention-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr25m-memory-retention-rsi-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr25x-bridge-disjoint-audit",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr25x-bridge-disjoint-audit-2026-12-02`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr28",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Persistent governed-memory RSI across four missions, each in a fresh OS process.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr3-proofloop-falsework-keystone-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr3-proofloop-falsework-keystone-rsi-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr34",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Open-ended RSI: the recursive-compounding claim, the sealed test and the published correction.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr4-live-llm-trinity-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr4-live-llm-trinity-rsi-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr5-witness-provenance-audit",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr5-witness-provenance-audit-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr5b-self-written-witnesses",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr5b-self-written-witnesses-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr7x-credit-assignment",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr7x-credit-assignment-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr8-supreme-trinity-agi-rsi",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr8-supreme-trinity-agi-rsi-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr9d-gate-diagnostic",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr9d-gate-diagnostic-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr9e-reuse-generation",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr9e-reuse-generation-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr9f-shift-boundary",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr9f-shift-boundary-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr9g-calibrated-transfer",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr9g-calibrated-transfer-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr9h-powered-calibration",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr9h-powered-calibration-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-ksr9i-mismatch-control",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 sealed study `ksr9i-mismatch-control-2026-12-01`, with its own verifier.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-meta",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A research process selected from the lineage's own measurements, a hand-written control, and the plateau.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-oel1",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Open-ended lineage: exchange completes a capability neither lineage can invent alone.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-oel1r",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Fresh-salt replication of the open-ended-lineage ceiling.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-oel2",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: An invented macro that failed, and the diagnosis that made the next study possible.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-oel3",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Joint identification repairs the failure \u2014 and the hypothesis that did not hold is kept.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-org1",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A cognitive organism on real CLADDER stories: measure the surface gap, inherit, compose, transfer.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-org2",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The same organism in a different domain, importing capabilities across campaigns.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-prs",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Pure RSI genesis: level-1 inheritance against a random-generalisation control \u2014 and what the control showed.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-rsd",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The decidability docket: 80% of the line's matched contrasts could not detect a 5-point effect.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-sia19v",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: Mutation audit of the statistics that certify every verdict in the line.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-sia3",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The measured price of a sparse discovery: how many evaluations for the second of three.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-synth",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: A synthesised improvement operator, with an untargeted-search control at the same fit budget.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-study-synth2",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 one sealed study: The inheritance advantage is a window, not a curve; parity from a small budget upward.",
+  "bundles": 1
+ },
+ {
+  "repo": "cain-42-superorganism-quorum-laws",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 Superorganism laws: quorum n>2m, independence at every layer, Byzantine collectives, colony scaling",
+  "bundles": 344
+ },
+ {
+  "repo": "cain-42-surface-verifiers",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 browser and certificate verifiers, assurance succession and the forecast docket.",
+  "bundles": 5
+ },
+ {
+  "repo": "cain-42-swarm-workforce",
+  "description": "CAIN-42 \u00b7 Governed swarm and workforce fabric \u00b7 offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-actionproof",
+  "description": "CAIN-42 tool \u2014 Proof object for an action: intent, authority, effect and evidence bound together. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-agent-id",
+  "description": "CAIN-42 tool \u2014 Agent identity records with signed delegation and revocation. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-agent-marketplace",
+  "description": "CAIN-42 tool \u2014 Marketplace primitives for governed agents and their capabilities. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-content-provenance",
+  "description": "CAIN-42 tool \u2014 Content provenance records with signed, checkable lineage. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-derivation-copilot",
+  "description": "CAIN-42 tool \u2014 Derivation assistant that keeps a checkable chain from premises to a result. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-guardian-scorecard",
+  "description": "CAIN-42 tool \u2014 Scorecard over governance checks with an evidence trail. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-multi-agent-failure-tracer",
+  "description": "CAIN-42 tool \u2014 Traces a multi-agent failure back to the first divergence. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-pii-redactor",
+  "description": "CAIN-42 tool \u2014 Deterministic PII redaction with a fail-closed contract. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-tool-vericoding-gate",
+  "description": "CAIN-42 tool \u2014 Formal-verification gate: a candidate is accepted only when an SMT check proves it. Test run recorded; source withheld.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-trust-fabric-evidence",
+  "description": "259 OMEGA-sealed CAIN-42 trust-fabric bundles: PBFT anchoring, seals, governed memory, revocation",
+  "bundles": 259
+ },
+ {
+  "repo": "cain-42-trustledger",
+  "description": "A deterministic trust score per agent, and a gate that blocks agents that keep being wrong. Live-tested, independently re-scored evidence.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-vagi-agents",
+  "description": "CAIN-42 \u00b7 CAIN-42 VAGI Agents \u2014 12 governed industry desks with signed decisions \u00b7 offline-verifiable evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-verifier-kits",
+  "description": "CAIN-42 OMEGA seal index, verifiers and clean-copy reviewer kits",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-verifier-redteam",
+  "description": "CAIN-42 AGI\u2013RSI evidence \u2014 tamper published bundles and require their own verifiers to reject the change.",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-42-websites",
+  "description": "Static snapshot of cainstudio.online, mcpgate.online and clawx.click",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-001-cain-longproof",
+  "description": "CAIN-A75-001 \u2014 CAIN LongProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-002-cain-physiproof",
+  "description": "CAIN-A75-002 \u2014 CAIN PhysiProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-003-cain-looptrace",
+  "description": "CAIN-A75-003 \u2014 CAIN LoopTrace: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-004-cain-carryproof",
+  "description": "CAIN-A75-004 \u2014 CAIN CarryProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-005-cain-origintrace",
+  "description": "CAIN-A75-005 \u2014 CAIN OriginTrace: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-006-cain-swarmlease",
+  "description": "CAIN-A75-006 \u2014 CAIN SwarmLease: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-007-cain-twinsim",
+  "description": "CAIN-A75-007 \u2014 CAIN TwinSim: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-008-cain-robotgate",
+  "description": "CAIN-A75-008 \u2014 CAIN RobotGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-009-cain-labdelta",
+  "description": "CAIN-A75-009 \u2014 CAIN LabDelta: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-010-cain-failforward",
+  "description": "CAIN-A75-010 \u2014 CAIN FailForward: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-011-cain-formproof",
+  "description": "CAIN-A75-011 \u2014 CAIN FormProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-012-cain-bindproof",
+  "description": "CAIN-A75-012 \u2014 CAIN BindProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-013-cain-modelmesh",
+  "description": "CAIN-A75-013 \u2014 CAIN ModelMesh: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-014-cain-memoryseal",
+  "description": "CAIN-A75-014 \u2014 CAIN MemorySeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-015-cain-contextseal",
+  "description": "CAIN-A75-015 \u2014 CAIN ContextSeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-016-cain-dreamguard",
+  "description": "CAIN-A75-016 \u2014 CAIN DreamGuard: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-017-cain-skillseal",
+  "description": "CAIN-A75-017 \u2014 CAIN SkillSeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-018-cain-fleetgovern",
+  "description": "CAIN-A75-018 \u2014 CAIN FleetGovern: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-019-cain-runtimecage",
+  "description": "CAIN-A75-019 \u2014 CAIN RuntimeCage: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-020-cain-kernelcage",
+  "description": "CAIN-A75-020 \u2014 CAIN KernelCage: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-021-cain-credseal",
+  "description": "CAIN-A75-021 \u2014 CAIN CredSeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-022-cain-walletlease",
+  "description": "CAIN-A75-022 \u2014 CAIN WalletLease: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-023-cain-proofpatch",
+  "description": "CAIN-A75-023 \u2014 CAIN ProofPatch: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-024-cain-codegate",
+  "description": "CAIN-A75-024 \u2014 CAIN CodeGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-025-cain-fleetforge",
+  "description": "CAIN-A75-025 \u2014 CAIN FleetForge: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-026-cain-wormseal",
+  "description": "CAIN-A75-026 \u2014 CAIN WORMSeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-027-cain-agentlease",
+  "description": "CAIN-A75-027 \u2014 CAIN AgentLease: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-028-cain-mobilegate",
+  "description": "CAIN-A75-028 \u2014 CAIN MobileGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-029-cain-personascope",
+  "description": "CAIN-A75-029 \u2014 CAIN PersonaScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-030-cain-connectguard",
+  "description": "CAIN-A75-030 \u2014 CAIN ConnectGuard: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-031-cain-graphscope",
+  "description": "CAIN-A75-031 \u2014 CAIN GraphScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-032-cain-retrievetrace",
+  "description": "CAIN-A75-032 \u2014 CAIN RetrieveTrace: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-033-cain-clinicgate",
+  "description": "CAIN-A75-033 \u2014 CAIN ClinicGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-034-cain-regevidence",
+  "description": "CAIN-A75-034 \u2014 CAIN RegEvidence: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-035-cain-livegate",
+  "description": "CAIN-A75-035 \u2014 CAIN LiveGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-036-cain-threattrace",
+  "description": "CAIN-A75-036 \u2014 CAIN ThreatTrace: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-037-cain-execgovern",
+  "description": "CAIN-A75-037 \u2014 CAIN ExecGovern: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-038-cain-parallelscope",
+  "description": "CAIN-A75-038 \u2014 CAIN ParallelScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-039-cain-fastlane",
+  "description": "CAIN-A75-039 \u2014 CAIN FastLane: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-040-cain-studiogate",
+  "description": "CAIN-A75-040 \u2014 CAIN StudioGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-041-cain-creativetrace",
+  "description": "CAIN-A75-041 \u2014 CAIN CreativeTrace: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-042-cain-nightlease",
+  "description": "CAIN-A75-042 \u2014 CAIN NightLease: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-043-cain-buildsim",
+  "description": "CAIN-A75-043 \u2014 CAIN BuildSim: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-044-cain-clauseproof",
+  "description": "CAIN-A75-044 \u2014 CAIN ClauseProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-045-cain-approvalgate",
+  "description": "CAIN-A75-045 \u2014 CAIN ApprovalGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-046-cain-ontopolicy",
+  "description": "CAIN-A75-046 \u2014 CAIN OntoPolicy: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-047-cain-commercescope",
+  "description": "CAIN-A75-047 \u2014 CAIN CommerceScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-048-cain-checkoutlease",
+  "description": "CAIN-A75-048 \u2014 CAIN CheckoutLease: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-049-cain-webtoolscan",
+  "description": "CAIN-A75-049 \u2014 CAIN WebToolScan: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-050-cain-riskmesh",
+  "description": "CAIN-A75-050 \u2014 CAIN RiskMesh: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-051-cain-identityseal",
+  "description": "CAIN-A75-051 \u2014 CAIN IdentitySeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-052-cain-a2aseal",
+  "description": "CAIN-A75-052 \u2014 CAIN A2ASeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-053-cain-consumerscope",
+  "description": "CAIN-A75-053 \u2014 CAIN ConsumerScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-054-cain-tracebench",
+  "description": "CAIN-A75-054 \u2014 CAIN TraceBench: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-055-cain-memorybench",
+  "description": "CAIN-A75-055 \u2014 CAIN MemoryBench: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-056-cain-benchproof",
+  "description": "CAIN-A75-056 \u2014 CAIN BenchProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-057-cain-refusalproof",
+  "description": "CAIN-A75-057 \u2014 CAIN RefusalProof: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-058-cain-frameworkbench",
+  "description": "CAIN-A75-058 \u2014 CAIN FrameworkBench: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-059-cain-browsergate",
+  "description": "CAIN-A75-059 \u2014 CAIN BrowserGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-060-cain-labgate",
+  "description": "CAIN-A75-060 \u2014 CAIN LabGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-061-cain-domainscope",
+  "description": "CAIN-A75-061 \u2014 CAIN DomainScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-062-cain-localcage",
+  "description": "CAIN-A75-062 \u2014 CAIN LocalCage: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-063-cain-chatapprove",
+  "description": "CAIN-A75-063 \u2014 CAIN ChatApprove: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-064-cain-agentatlas",
+  "description": "CAIN-A75-064 \u2014 CAIN AgentAtlas: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-065-cain-mobileseal",
+  "description": "CAIN-A75-065 \u2014 CAIN MobileSeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-066-cain-errandgate",
+  "description": "CAIN-A75-066 \u2014 CAIN ErrandGate: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-067-cain-campaignscope",
+  "description": "CAIN-A75-067 \u2014 CAIN CampaignScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-068-cain-thirdpartyseal",
+  "description": "CAIN-A75-068 \u2014 CAIN ThirdPartySeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-069-cain-interopseal",
+  "description": "CAIN-A75-069 \u2014 CAIN InteropSeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-070-cain-brandscope",
+  "description": "CAIN-A75-070 \u2014 CAIN BrandScope: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-071-cain-proactivelease",
+  "description": "CAIN-A75-071 \u2014 CAIN ProactiveLease: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-072-cain-workflowseal",
+  "description": "CAIN-A75-072 \u2014 CAIN WorkflowSeal: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-073-cain-plantwise",
+  "description": "CAIN-A75-073 \u2014 CAIN PlantWise: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-074-cain-mobilescale",
+  "description": "CAIN-A75-074 \u2014 CAIN MobileScale: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-a75-075-cain-delegationmeter",
+  "description": "CAIN-A75-075 \u2014 CAIN DelegationMeter: sealed sample delivery and evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-engine-actionproof",
+  "description": "ActionProof: rule engine that binds decisions to effects",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-engine-content-provenance",
+  "description": "Content provenance: signed origin and transformation trail",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-engine-derivation-copilot",
+  "description": "Derivation copilot: verified step-by-step mathematical derivation",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-engine-guardian-scorecard",
+  "description": "Guardian scorecard: deterministic governance score with evidence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-engine-multi-agent-failure-tracer",
+  "description": "Multi-agent failure tracer: causal attribution across agent handoffs",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-engine-pii-redactor",
+  "description": "PII redactor: deterministic span detection and redaction",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-engine-vericoding-gate",
+  "description": "VeriCoding gate: compile and verify generated code against a spec",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-cainbudget",
+  "description": "CAIN Budget: cost and budget control for agent actions",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-cainpay",
+  "description": "CAIN Pay: metered payments for governed machine actions",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-legal-auditor",
+  "description": "Legal auditor: policy and clause conformance checks",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-lexisguardian",
+  "description": "LexisGuardian: contract and obligation guard",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-memorymesh",
+  "description": "MemoryMesh: governed agent memory store",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-nexusmind",
+  "description": "NexusMind: multi-agent decision intelligence",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-omegarouter",
+  "description": "OmegaRouter: governed model and tool routing",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-tee-verifier",
+  "description": "TEE verifier: hardware attestation appraisal (software path)",
+  "bundles": 0
+ },
+ {
+  "repo": "cain-service-veritasengine",
+  "description": "Veritas engine: evidence-backed claim evaluation",
+  "bundles": 0
+ },
+ {
+  "repo": "cainstudio",
+  "description": "CAIN-42 is an AGI\u2013RSI research organism on a Byzantine trust fabric. Evidence, verifiers and the map.",
+  "bundles": 0
+ }
+]
